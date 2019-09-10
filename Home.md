@@ -14,3 +14,5 @@ Here I will list most of the changes I have made to the original Mutant Creature
 
 [[Mutant Zombie|Mutant-Zombie]]
 ## Items
+Creeper Shard
+* Has a 3 second delay between each use
