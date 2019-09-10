@@ -1,7 +1,7 @@
 # Welcome to the MutantBeasts wiki!
 Here I will list most of the changes I have made to the original Mutant Creatures mod.
 
-## Mobs
+## Entities
 [[Creeper Minion|Creeper-Minion]]
 
 [[Mutant Creeper|Mutant-Creeper]]
