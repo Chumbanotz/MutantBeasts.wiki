@@ -8,4 +8,4 @@
 * Their roar attack can now summon husks, drowned, and zombie villagers along with regular zombies based on the biome that they are summoned from and the spawn rates the zombies have in that biome
 * Two unused roar sounds have been added to their roar attack
 * Their roar can be heard from further away
-* Their hitbox height now matches the height of their model, and their eye height has been adjusted as wel
+* Their hitbox height now matches the height of their model, and their eye height has been adjusted as well
