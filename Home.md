@@ -2,6 +2,8 @@
 Here I will list most of the changes I have made to the original Mutant Creatures mod.
 
 ## Mobs
+[[Creeper Minion|Creeper-Minion]]
+
 [[Mutant Creeper|Mutant-Creeper]]
 
 [[Mutant Enderman|Mutant-Enderman]]
