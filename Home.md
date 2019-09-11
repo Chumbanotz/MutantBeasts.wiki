@@ -13,6 +13,10 @@ Here I will list most of the changes I have made to the original Mutant Creature
 [[Mutant Snow Golem|Mutant-Snow-Golem]]
 
 [[Mutant Zombie|Mutant-Zombie]]
+
+[[Spider-Pig|Spider Pig]]
+
+Zombie Minion - _Removed_
 ## Items
 Creeper Shard
 * Has a 3 second delay between each use
