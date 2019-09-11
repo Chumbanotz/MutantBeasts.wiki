@@ -4,6 +4,8 @@ Here I will list most of the changes I have made to the original Mutant Creature
 ## Entities
 [[Creeper Minion|Creeper-Minion]]
 
+[[Enderman Clone|Enderman-Clone]]
+
 [[Mutant Creeper|Mutant-Creeper]]
 
 [[Mutant Enderman|Mutant-Enderman]]
