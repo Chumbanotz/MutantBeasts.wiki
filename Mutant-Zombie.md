@@ -1,4 +1,4 @@
-* Are now a subclass of zombies, meaning they will respond to other zombies being harmed, can convert villagers into zombie villagers, wandering traders will run from them, but they do not have a baby form, cannot convert into a drowned, and do not use the zombie reinforcement mechanic
+* Are now a subclass of zombies, meaning they will respond to other zombies being harmed, can convert villagers into zombie villagers, wandering traders will run from them, but they do not have a baby form, cannot convert into a drowned
 * Will wander through villages at night like other zombies
 * Mutant Zombie Villagers are currently disabled because the look of zombie villagers has changed a lot
 * Will attack baby turtles like other zombies, but not immediately
