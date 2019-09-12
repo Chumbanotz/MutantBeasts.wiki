@@ -8,3 +8,8 @@
 * Two unused roar sounds have been added to their roar attack
 * Their roar can be heard from further away
 * Their hitbox height now matches the height of their model, and their eye height has been adjusted as well
+* Take 50% less damage from projectiles
+* Can destroy leaves like a ravager and glass by moving into them, but only when it has a target
+* Throw attack will dismount target if it is riding, can be affected by strength and weakness potions, and fall damage will be dealt to the target properly
+* Ground melee respects mobGriefing gamerule, and can destroy solid blocks including glass and leaves and interact with others
+* Made their ground melee harder to avoid
