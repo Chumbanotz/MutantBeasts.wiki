@@ -1,6 +1,6 @@
 
 * Are now a subclass of creepers, meaning that Iron Golems won’t attack them on sight, that they can cause mobs that can drop their heads to do so when powered, and when you take on their view in spectator mode, the screen will appear pixelated and green
-* Will attack cats on sight as they have with ocelots, but for both with a long delay (I choose to do this so that villages stand a better chance of not being destroyed)
+* Will attack cats as they have with ocelots, but for both with a long delay (I choose to do this so that villages stand a better chance of not being destroyed)
 * Are now immune to each other’s explosions, but will not be healed by these explosions
 * Can step up one full block without having to jump
 * 100% knockback resistance
