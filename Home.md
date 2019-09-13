@@ -20,9 +20,10 @@ Here I will list most of the changes I have made to the original Mutant Creature
 
 Zombie Minion - _Removed_
 ## Items
+Chemical X - Currently doesn't work
+
 Creeper Shard
 * Has a 3 second delay between each use
-
 
 Hulk Hammer
 * Has a 1.5 second delay between each use
