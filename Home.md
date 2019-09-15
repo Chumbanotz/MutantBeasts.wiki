@@ -21,7 +21,9 @@ You can assume what is listed here to apply to both the 1.12.2 and 1.14.4 versio
 
 Zombie Minion - _Removed_
 ## Items
-Chemical X - Currently doesn't work
+Chemical X - Not yet functional
+
+Creeper Stats - Not yet functional
 
 Creeper Shard
 * Has a 3 second delay between each use
