@@ -1,0 +1,4 @@
+# Changes from Mutant Creatures
+* Immune to each other's explosions, but not healed by them
+* Ignored by Iron Golems and Mutant Snow Golems
+* Do not immediately target cats and ocelots (To save villages from destruction)
