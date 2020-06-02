@@ -1,7 +1,7 @@
 # Changes from Mutant Creatures
 * Not called IMCOMPLETE in-game anymore, of course
 * Can be fed what a [Pig](https://minecraft.gamepedia.com/Pig#Breeding) eats, which it can be bred with or for its owner to heal it with
-* Will follow a player holding a Carrot on a Stick or a Fermented Spider Eye
+* Will follow a player holding a Carrot on a Stick
 * Can be created by using Chemical X on a Pig, but only if the Pig has been fed a Fermented Spider Eye
 * Can be saddled, which is required to ride one. Its owner can sneak and right-click a saddled one to remove the saddle.
 * Use the jump bar horses use that replace the experience bar when a player rides it. Its horizontal jump strength can be changed using this bar.
