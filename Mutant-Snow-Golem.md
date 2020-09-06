@@ -7,3 +7,4 @@
 * Heal slowly when it's snowing
 * Can only spread snow in biomes with a temperature less then 0.95
 * Do not drop a Jack O' Lantern when killed, as they can be sheared like a normal Snow Golem to drop it
+* (1.14.4+) Will wander towards and stay near a village ([or what counts as a village](https://minecraft.gamepedia.com/Village/Mechanics#Village_definition)) when it is not following a player
